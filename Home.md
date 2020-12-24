@@ -1,1 +1,1 @@
-Welcome to the Stovokor-A-Minecraft-Modpack wiki!
+Welcome to the Stovokor: A Minecraft Modpack wiki!
