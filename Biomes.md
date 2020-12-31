@@ -40,7 +40,6 @@
 | 37 | Mesa | No | No | DRY, MESA, SANDY | - | Minecraft |  |
 | 38 | Mesa Plateau F | No | No | DRY, MESA, SANDY, SPARSE | - | Minecraft |  |
 | 39 | Mesa Plateau | No | No | DRY, MESA, SANDY | - | Minecraft |  |
-| 40 | A mod doesn't support extended biome IDs -- report to JEID | - | - | - | - | JustEnoughIDs | Debug biome for JustEnoughIDs |
 | 41 | Prairie | Yes | No | PLAINS | Yes | Project: Vibrant Journeys |  |
 | 42 | Redwoods | Yes | No | CONIFEROUS, FOREST | - | Project: Vibrant Journeys |  |
 | 43 | Redwood Peaks | Yes | No | CONIFEROUS, FOREST, MOUNTAIN | - | Project: Vibrant Journeys |  |
