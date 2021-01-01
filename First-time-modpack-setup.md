@@ -16,9 +16,13 @@
 > 5. There is not much else to tweak here, other than _Shaders_ if you wish (see _Optional: Shaders_ at the bottom of this page). I do not recommend doing so unless you have a higher end computer and have explored shaders a bit already.
 > 6. If you encounter any issues with lag, contact the modpack author. Other video settings may be possibly tweaked to assist you in running the modpack. Everything else should operate within the parameters of the author's wishes and default capabilities of your computer.
 > ### Controls
-> 1. I do not recommend tweaking anything in here until after you've played with the modpack for a little bit. If you wish to, however, based on prior experience, you may do so. Contacting the modpack author can assist you with figuring out a better layout, if you would like the assistance.
+> I do not recommend tweaking anything in here until after you've played with the modpack for a little bit. If you wish to, however, based on prior experience, you may do so. Contacting the modpack author can assist you with figuring out a better layout, if you would like the assistance.
+> ### The rest of the Options menu
+> It is not recommended you tweak anything else in the _Options_ menu, unless you wish to use Minecraft in another language (which will still limit you, as the grand majority of mods are not translated). That being said, changing anything else **should** (keyword) not break the modpack or prevent enjoyment on the official multiplayer server. If you do in fact break anything or find issues however, you may wish to contact the modpack author or check the Discord server for the default options and relevant config files again.
+> ### Mod options
+> **DO NOT**, and I repeat, **DO NOT** touch anything _Config_ wise in the _Mods_ menu. Changes here will **ABSOLUTELY** break the modpack's compatibility with the official multiplayer server. You may not notice anything immediately, but there will be consequences on your end, up to and including crashes to desktop.
 > ### Restart the game
-> 1. If you edited anything, it is advised you restart your game at this point. Click _Quit Game_ on the main menu, and relaunch the game from the launcher.
+> If you edited anything, it is advised you restart your game at this point. Click _Quit Game_ on the main menu, and relaunch the game from the launcher.
 ## 2. Test out a singleplayer creative game prior to joining the server
 > 1. Click _Singleplayer_ on the main menu.
 > 2. Click _Create New World_.
@@ -27,7 +31,7 @@
 > 5. As soon as the world loads, walk around a bit and test things out to see if you have any lag issues. You may be prompted with some default messages, updates available, etc.; just wait a moment for them to disappear. If you see the default message available for VoxelMap, press the _Z_ key twice.
 > 6. If everything goes alright during the last step, face a direction that you can run off into. Double tap and hold the _W_ key to start running, then double tap and hold the _Spacebar_ for a moment to start creative flight. Continue to fly into this direction for around a minute. Make sure you do not have any severe lag issues. You may experience some lag; this is okay, as you are flying at a **very high speed** and the world is generating around you on your computer rather than the server.
 > 7. Once you have flown for about a minute, turn back around 180 degrees and fly back the direction you came. You may want to land to do the running start for faster flight again. Ensure you have no lag issues. If you encounter very much lag here after the first few moments, it may signal a problem, as the world should have already generated as you flew through the first time but may have tapered off toward the end.
-> 8. After a moment, land and determine if you need or want to tweak _Render Distance_. _FOV_, _Volume_, _Animations_, _Controls_, etc. from the _Options_ menu using the _Esc_ key. If you are experiencing issues and do not know what to do, contact the modpack author for assistance.
+> 8. After a moment, land and determine if you need or want to tweak _Render Distance_. _FOV_ (Field of View, if you feel the screen is not presented as wide enough), _Volume_, _Animations_, _Controls_, etc. from the _Options_ menu using the _Esc_ key. If you are experiencing issues and do not know what to do, contact the modpack author for assistance.
 > 9. You may continue to mess around in this test world, or you may hit the _Esc_ key and click _Exit_ to return to the main menu. Feel free to delete the test world in the _Singleplayer_ menu.
 ## 3. Add the official multiplayer server to the multiplayer menu
 > 1. Click _Multiplayer_ on the main menu.
