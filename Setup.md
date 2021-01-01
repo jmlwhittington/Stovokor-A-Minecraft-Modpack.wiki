@@ -1,0 +1,44 @@
+## 1. Mess around with options before doing anything else
+> ### BetterFps Options
+> 1. Open up a File Explorer window (_Start_ key>_File Explorer_), type _%AppData%_ into the address bar, open the modpack folder, open the _mods_ folder, and double click _BetterFps-1.4.8.jar_.
+> 2. In the new window that has opened, click _Test Algorithms_. Wait a moment for the test to complete, then take note of which algorithm the bottom button offers to change you to (_Change algorithm to X_). Click _Benchmark Again_, and do this at least four more times, taking note of the algorithm on the button each time.
+> 3. If the same one appears at least three times, close out of the _BetterFps Installer_ window, and change the algorithm in the Minecraft options. If you get a variety of algorithms, run the test five more times and take your pick from the algorithms with the lowest ms.
+> 4. Click _Done_.
+> ### Music & Sounds
+> 1. Change the _Master Volume_ to a level you are comfortable with. You may wish to change this again later in game.
+> 2. You also have the option to tweak other sound levels in this menu. You may do so, but this is up to your personal preferences.
+> 3. You may also _Show Subtitles_ in this menu if you wish, which displays the name of sounds occurring around you at the bottom right of the screen. This has a fairly large range in-game, but can help identify things you may not recognize.
+> ### Video Settings
+> 1. Adjust _Render Distance_, if you wish. It is not advisable to go above _16 Far_, but the default _12 Normal+_ may also be too much, depending on your computer and/or personal preferences. If this is the case, do not go below _8 Normal_.
+> 2. Adjust _Max Framerate_, if you wish. Just a note: changing this off of _VSync_ can actually increase your CPU load.
+> 3. Adjust _Animations_ if your computer is lower end. You can turn off specific animations, or lower the particle levels. You may not discover any issues until in-game.
+> 4. _Show FPS_, inside of the _Other_ menu, if you wish.
+> 5. There is not much else to tweak here, other than _Shaders_ if you wish (see _Optional: Shaders_ at the bottom of this page). I do not recommend doing so unless you have a higher end computer and have explored shaders a bit already.
+> 6. If you encounter any issues with lag, contact the modpack author. Other video settings may be possibly tweaked to assist you in running the modpack. Everything else should operate within the parameters of the author's wishes and default capabilities of your computer.
+> ### Controls
+> 1. I do not recommend tweaking anything in here until after you've played with the modpack for a little bit. If you wish to, however, based on prior experience, you may do so. Contacting the modpack author can assist you with figuring out a better layout, if you would like the assistance.
+> ### Restart the game
+> 1. If you edited anything, it is advised you restart your game at this point. Click _Quit Game_ on the main menu, and relaunch the game from the launcher.
+## 2. Test out a singleplayer creative game prior to joining the server
+> 1. Click _Singleplayer_ on the main menu.
+> 2. Click _Create New World_.
+> 3. The _World Name_ is irrelevant, but the _Game Mode_ **must be on creative**.
+> 4. Click _Create New World_ to start the process. Be patient, it may take a few seconds.
+> 5. As soon as the world loads, walk around a bit and test things out to see if you have any lag issues. You may be prompted with some default messages, updates available, etc.; just wait a moment for them to disappear. If you see the default message available for VoxelMap, press the _Z_ key twice.
+> 6. If everything goes alright during the last step, face a direction that you can run off into. Double tap and hold the _W_ key to start running, then double tap and hold the _Spacebar_ for a moment to start creative flight. Continue to fly into this direction for around a minute. Make sure you do not have any severe lag issues. You may experience some lag; this is okay, as you are flying at a **very high speed** and the world is generating around you on your computer rather than the server.
+> 7. Once you have flown for about a minute, turn back around 180 degrees and fly back the direction you came. You may want to land to do the running start for faster flight again. Ensure you have no lag issues. If you encounter very much lag here after the first few moments, it may signal a problem, as the world should have already generated as you flew through the first time but may have tapered off toward the end.
+> 8. After a moment, land and determine if you need or want to tweak _Render Distance_. _FOV_, _Volume_, _Animations_, _Controls_, etc. from the _Options_ menu using the _Esc_ key. If you are experiencing issues and do not know what to do, contact the modpack author for assistance.
+> 9. You may continue to mess around in this test world, or you may hit the _Esc_ key and click _Exit_ to return to the main menu. Feel free to delete the test world in the _Singleplayer_ menu.
+## 3. Add the official multiplayer server to the multiplayer menu
+> 1. Click _Multiplayer_ on the main menu.
+> 2. Click _Add Server_.
+> 3. Change the _Server Name_ to _Stovokor_.
+> 4. Enter the _Server Address_ from the Discord server or other official source.
+> 5. Click _Done_.
+> 6. Join when ready.
+## Optional: Shaders
+> If you would like to mess around with shaders, this is totally okay! This will not interfere with anything other than maybe default shaders in the Twilight Forest and Betweenlands mods. If you experience issues with those or any other mods, contact the modpack author for assistance. There are multiple ways around some of these issues.
+
+> To install a shader, download the file from whatever official source you can find (be sure to stay safe on the Internet!), then go to the _Video Settings_ in the _Options_ menu. Click _Shaders_, then click _Shaders Folder_ at the bottom of the screen. Drag the shader _.rar_ file into the folder that appears, then close it. Make sure you are in the main menu, as this process may freeze Minecraft otherwise. Click the shader you installed inside of the menu from here, and wait a moment. If it takes any longer than a few minutes, you may wish to forcibly close out of Minecraft. If this happens again, your computer may not be able to support the shader you have chosen. From here, you can tweak _Shader Options_ and other options here in the main _Shaders_ menu, if you know what you are doing.
+
+> If the shader produces lag, the modpack author will unfortunately not be able to help out, as Minecraft and Java are finicky beasts. Your computer may be higher end, but shaders may still fight you, so use at your own risk!
