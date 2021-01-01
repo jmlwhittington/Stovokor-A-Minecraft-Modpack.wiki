@@ -10,7 +10,7 @@
 > 3. You may also _Show Subtitles_ in this menu if you wish, which displays the name of sounds occurring around you at the bottom right of the screen. This has a fairly large range in-game, but can help identify things you may not recognize.
 > ### Video Settings
 > 1. Adjust _Render Distance_, if you wish. It is not advisable to go above _16 Far_, but the default _12 Normal+_ may also be too much, depending on your computer and/or personal preferences. If this is the case, do not go below _8 Normal_.
-> 2. Adjust _Max Framerate_, if you wish. Just a note: changing this off of _VSync_ can actually increase your CPU load.
+> 2. Adjust _Max Framerate_, if you wish. You may experience frame skipping if you put it on _VSync_.
 > 3. Adjust _Animations_ if your computer is lower end. You can turn off specific animations, or lower the particle levels. You may not discover any issues until in-game.
 > 4. _Show FPS_, inside of the _Other_ menu, if you wish.
 > 5. There is not much else to tweak here, other than _Shaders_ if you wish (see _Optional: Shaders_ at the bottom of this page). I do not recommend doing so unless you have a higher end computer and have explored shaders a bit already.
