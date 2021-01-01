@@ -37,9 +37,9 @@
 > 11. Click _Options_ at the bottom of the screen. You may turn on _Deathpoints_ here if you wish (which creates a waypoint at the location of death whenever you die), or tweak the _Max Distance_ for waypoints if you find there to be too much clutter on the screen while playing.
 > 12. Click _Done_, and then click it again on the next screen.
 > 13. Click _Options_ near the bottom right of the screen.
-> 14. From here, you may tweak the _Location_ of the map on the screen (top right is recommended due to GUI elements from other mods), _Square Map_ (versus circular), _In-game Waypoints_ (_Signs_ is default), _Size_ (_Large_ is default), or _Minimap Rotation_ (presented as _options.minimap.rotation, and affects whether north is always aligned with the top or the map rotates with your orientation in-game).
+> 14. From here, you may tweak the _Location_ of the map on the screen (top right is recommended due to GUI elements from other mods), _Square Map_ (versus circular), _In-game Waypoints_ (_Signs_ is default), _Size_ (_Large_ is default), or _Minimap Rotation_ (presented as _options.minimap.rotation, and affects whether north is always aligned with the top or the map rotates with your orientation in-game). You may also _Hide Minimap_ from this menu, if you ever need to for some reason.
 > 15. Click _Radar_. From here, you may tweak whether other players are presented on the map, how they're presented, and if mobs (hostile or passive) appear. It is not recommended you turn on hostile or passive mob radar, as it will not only increase CPU load on your computer, but also clutter the map intensely.
-> 16. It is not recommended you tweak other minimap options, as it may lag your computer or interfere with enjoyment of the modpack.
+> 16. It is not recommended you tweak other minimap options, as it may lag your computer or interfere with enjoyment of the modpack. If you do decide to play around, you may contact the modpack author or check the Discord server for default minimap options.
 > 17. From here, you may continue to mess around in this test world, or you may hit the _Esc_ key and click _Exit_ to return to the main menu. Feel free to delete the test world in the _Singleplayer_ menu.
 ## 3. Add the official multiplayer server to the multiplayer menu
 > 1. Click _Multiplayer_ on the main menu.
