@@ -40,63 +40,63 @@
 | 37 | Mesa | No | No | DRY, MESA, SANDY | - | Minecraft |  |
 | 38 | Mesa Plateau F | No | No | DRY, MESA, SANDY, SPARSE | - | Minecraft |  |
 | 39 | Mesa Plateau | No | No | DRY, MESA, SANDY | - | Minecraft |  |
-| 41 | Prairie | Yes | No | PLAINS | Yes | Project: Vibrant Journeys |  |
-| 42 | Redwoods | Yes | No | CONIFEROUS, FOREST | - | Project: Vibrant Journeys |  |
-| 43 | Redwood Peaks | Yes | No | CONIFEROUS, FOREST, MOUNTAIN | - | Project: Vibrant Journeys |  |
-| 44 | Willow Swamp | Yes | No | LUSH, SWAMP, WET | - | Project: Vibrant Journeys |  |
-| 45 | Boreal Forest | Yes | High elevations | COLD, CONIFEROUS, FOREST | - | Project: Vibrant Journeys |  |
-| 46 | Snowy Boreal Forest | - | Yes | COLD, CONIFEROUS, FOREST, SNOWY | - | Project: Vibrant Journeys |  |
-| 47 | Aspen Grove | Yes | No | FOREST | - | Project: Vibrant Journeys |  |
-| 48 | Overgrown Spires | Yes | No | FOREST, JUNGLE | - | Project: Vibrant Journeys |  |
-| 49 | Blossoming Fields | Yes | No | FOREST | Yes | Project: Vibrant Journeys |  |
-| 50 | Highlands | Yes | No | PLAINS | - | Aether II | Only exists in the Aether |
-| 51 | Magnetic Hills | Yes | No | HILLS, HOT, SPARSE | - | Aether II | Only exists in the Aether |
-| 52 | Arctic Peaks | - | Yes | COLD, DENSE, MOUNTAIN, SNOWY | - | Aether II | Only exists in the Aether |
-| 53 | Forgotten Highlands | Yes | No | DENSE | - | Aether II | Only exists in the Aether |
-| 54 | Irradiated Forests | Yes | No | DENSE, FOREST, HOT | - | Aether II | Only exists in the Aether |
-| 55 | Aether Void | - | - | VOID | - | Aether II | Only exists for Aether II content |
-| 56 | Instanced Zone | No | No | - | - | Aether II | Only exists for Aether II content |
-| 57 | Twilight Lake | Yes | No | OCEAN, TWILIGHT, WATER | - | Twilight Forest | Only exists in the Twilight Forest |
-| 58 | Twilight Forest | Yes | No | FOREST, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
-| 59 | Dense Twilight Forest | Yes | No | DENSE, FOREST, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
-| 60 | Twilight Highlands | Yes | No | CONIFEROUS, FOREST, MOUNTAIN, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
-| 61 | Mushroom Forest | Yes | No | FOREST, MUSHROOM, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
-| 62 | Twilight Swamp | Yes | No | SWAMP, TWILIGHT, WET | - | Twilight Forest | Only exists in the Twilight Forest |
-| 63 | Twilight Stream | Yes | No | RIVER, TWILIGHT, WATER | - | Twilight Forest | Only exists in the Twilight Forest |
-| 64 | Snowy Forest | - | Yes | COLD, CONIFEROUS, FOREST, SNOWY, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
-| 65 | Twilight Glacier | - | Yes | COLD, SNOWY, TWILIGHT, WASTELAND | - | Twilight Forest | Only exists in the Twilight Forest |
-| 66 | Twilight Clearing | Yes | No | PLAINS, SPARSE, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
-| 67 | Oak Savanna | No | No | FOREST, SPARSE, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
-| 68 | Firefly Forest | Yes | No | FOREST, LUSH, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
-| 69 | Deep Mushroom Forest | Yes | No | FOREST, MUSHROOM, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
-| 70 | Dark Forest | Yes | No | DENSE, FOREST, SPOOKY, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
-| 71 | Enchanted Forest | Yes | No | FOREST, MAGICAL, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
-| 72 | Fire Swamp | Yes | No | HOT, SWAMP, TWILIGHT, WASTELAND | - | Twilight Forest | Only exists in the Twilight Forest |
-| 73 | Dark Forest Center | Yes | No | DENSE, FOREST, MAGICAL, SPOOKY, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
-| 74 | Final Plateau | Yes | No | DEAD, DRY, MESA, TWILIGHT, WASTELAND | - | Twilight Forest | Only exists in the Twilight Forest |
-| 75 | Thornlands | Yes | No | DEAD, DRY, HILLS, TWILIGHT, WASTELAND | - | Twilight Forest | Only exists in the Twilight Forest |
-| 76 | Spooky Forest | Yes | No | DEAD, DENSE, FOREST, SPOOKY, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
-| 77 | Space | - | - | - | - | Galacticraft | Only exists for Galacticraft content |
-| 78 | Venus Mountain | - | - | - | - | Galacticraft | Only exists for Galacticraft content |
-| 79 | Venus Valley | - | - | - | - | Galacticraft | Only exists for Galacticraft content |
-| 80 | Anu | - | - | - | - | Fossils and Archeology Revival | Only exists for Fossils and Archeology Revival content |
-| 81 | Treasure | - | - | - | - | Fossils and Archeology Revival | Only exists for Fossils and Archeology Revival content |
-| 82 | Volcano | No | No | DEAD, DRY, HOT, WASTELAND | - | Fossils and Archeology Revival |  |
-| 83 | Glacier | - | Yes | COLD, DEAD, SNOWY, SPARSE, WASTELAND | - | Ice and Fire |  |
-| 84 | Ruthless Sands | - | - | DRY, HOT, NETHER, PLAINS, SANDY, SAVANNA | - | NetherEx | Only exists in the Nether |
-| 85 | Fungi Forest | - | - | COLD, DRY, HOT, MUSHROOM, NETHER, PLAINS, SAVANNA, WET | - | NetherEx | Only exists in the Nether |
-| 86 | Torrid Wasteland | - | - | DRY, HOT, NETHER, PLAINS, SAVANNA, WASTELAND | - | NetherEx | Only exists in the Nether |
-| 87 | Arctic Abyss | - | - | COLD, DRY, NETHER, PLAINS, WET | - | NetherEx | Only exists in the Nether |
-| 88 | Patchy Islands | Yes | No | SWAMP, WATER, WET | - | Betweenlands | Only exists in the Betweenlands |
-| 89 | Swamplands | Yes | No | DENSE, FOREST, SWAMP, WATER, WET | - | Betweenlands | Only exists in the Betweenlands |
-| 90 | Deep Waters | Yes | No | SWAMP, WATER | - | Betweenlands | Only exists in the Betweenlands |
-| 91 | Coarse Islands | Yes | No | SWAMP, WATER, WET | - | Betweenlands | Only exists in the Betweenlands |
-| 92 | Raised Isles | Yes | No | SWAMP, WATER, WET | - | Betweenlands | Only exists in the Betweenlands |
-| 93 | Sludge Plains | Yes | No | DEAD, SWAMP, WASTELAND, WET | - | Betweenlands | Only exists in the Betweenlands |
-| 94 | Marsh 0 | Yes | No | SWAMP, WATER, WET | - | Betweenlands | Only exists in the Betweenlands |
-| 95 | Marsh 1 | Yes | No | SWAMP, WATER, WET | - | Betweenlands | Only exists in the Betweenlands |
-| 96 | Swamplands Clearing | Yes | No | DENSE, FOREST, SWAMP, WATER, WET | - | Betweenlands | Only exists in the Betweenlands |
-| 97 | Sludge Plains Clearing | Yes | No | DEAD, SWAMP, WASTELAND, WET | - | Betweenlands | Only exists in the Betweenlands |
+| 40 | Prairie | Yes | No | PLAINS | Yes | Project: Vibrant Journeys |  |
+| 41 | Redwoods | Yes | No | CONIFEROUS, FOREST | - | Project: Vibrant Journeys |  |
+| 42 | Redwood Peaks | Yes | No | CONIFEROUS, FOREST, MOUNTAIN | - | Project: Vibrant Journeys |  |
+| 43 | Willow Swamp | Yes | No | LUSH, SWAMP, WET | - | Project: Vibrant Journeys |  |
+| 44 | Boreal Forest | Yes | High elevations | COLD, CONIFEROUS, FOREST | - | Project: Vibrant Journeys |  |
+| 45 | Snowy Boreal Forest | - | Yes | COLD, CONIFEROUS, FOREST, SNOWY | - | Project: Vibrant Journeys |  |
+| 46 | Aspen Grove | Yes | No | FOREST | - | Project: Vibrant Journeys |  |
+| 47 | Overgrown Spires | Yes | No | FOREST, JUNGLE | - | Project: Vibrant Journeys |  |
+| 48 | Blossoming Fields | Yes | No | FOREST | Yes | Project: Vibrant Journeys |  |
+| 49 | Highlands | Yes | No | PLAINS | - | Aether II | Only exists in the Aether |
+| 50 | Magnetic Hills | Yes | No | HILLS, HOT, SPARSE | - | Aether II | Only exists in the Aether |
+| 51 | Arctic Peaks | - | Yes | COLD, DENSE, MOUNTAIN, SNOWY | - | Aether II | Only exists in the Aether |
+| 52 | Forgotten Highlands | Yes | No | DENSE | - | Aether II | Only exists in the Aether |
+| 53 | Irradiated Forests | Yes | No | DENSE, FOREST, HOT | - | Aether II | Only exists in the Aether |
+| 54 | Aether Void | - | - | VOID | - | Aether II | Only exists for Aether II content |
+| 55 | Instanced Zone | No | No | - | - | Aether II | Only exists for Aether II content |
+| 56 | Twilight Lake | Yes | No | OCEAN, TWILIGHT, WATER | - | Twilight Forest | Only exists in the Twilight Forest |
+| 57 | Twilight Forest | Yes | No | FOREST, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
+| 58 | Dense Twilight Forest | Yes | No | DENSE, FOREST, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
+| 59 | Twilight Highlands | Yes | No | CONIFEROUS, FOREST, MOUNTAIN, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
+| 60 | Mushroom Forest | Yes | No | FOREST, MUSHROOM, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
+| 61 | Twilight Swamp | Yes | No | SWAMP, TWILIGHT, WET | - | Twilight Forest | Only exists in the Twilight Forest |
+| 62 | Twilight Stream | Yes | No | RIVER, TWILIGHT, WATER | - | Twilight Forest | Only exists in the Twilight Forest |
+| 63 | Snowy Forest | - | Yes | COLD, CONIFEROUS, FOREST, SNOWY, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
+| 64 | Twilight Glacier | - | Yes | COLD, SNOWY, TWILIGHT, WASTELAND | - | Twilight Forest | Only exists in the Twilight Forest |
+| 65 | Twilight Clearing | Yes | No | PLAINS, SPARSE, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
+| 66 | Oak Savanna | No | No | FOREST, SPARSE, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
+| 67 | Firefly Forest | Yes | No | FOREST, LUSH, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
+| 68 | Deep Mushroom Forest | Yes | No | FOREST, MUSHROOM, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
+| 69 | Dark Forest | Yes | No | DENSE, FOREST, SPOOKY, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
+| 70 | Enchanted Forest | Yes | No | FOREST, MAGICAL, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
+| 71 | Fire Swamp | Yes | No | HOT, SWAMP, TWILIGHT, WASTELAND | - | Twilight Forest | Only exists in the Twilight Forest |
+| 72 | Dark Forest Center | Yes | No | DENSE, FOREST, MAGICAL, SPOOKY, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
+| 73 | Final Plateau | Yes | No | DEAD, DRY, MESA, TWILIGHT, WASTELAND | - | Twilight Forest | Only exists in the Twilight Forest |
+| 74 | Thornlands | Yes | No | DEAD, DRY, HILLS, TWILIGHT, WASTELAND | - | Twilight Forest | Only exists in the Twilight Forest |
+| 75 | Spooky Forest | Yes | No | DEAD, DENSE, FOREST, SPOOKY, TWILIGHT | - | Twilight Forest | Only exists in the Twilight Forest |
+| 76 | Space | - | - | - | - | Galacticraft | Only exists for Galacticraft content |
+| 77 | Venus Mountain | - | - | - | - | Galacticraft | Only exists for Galacticraft content |
+| 78 | Venus Valley | - | - | - | - | Galacticraft | Only exists for Galacticraft content |
+| 79 | Anu | - | - | - | - | Fossils and Archeology Revival | Only exists for Fossils and Archeology Revival content |
+| 80 | Treasure | - | - | - | - | Fossils and Archeology Revival | Only exists for Fossils and Archeology Revival content |
+| 81 | Volcano | No | No | DEAD, DRY, HOT, WASTELAND | - | Fossils and Archeology Revival |  |
+| 82 | Glacier | - | Yes | COLD, DEAD, SNOWY, SPARSE, WASTELAND | - | Ice and Fire |  |
+| 83 | Ruthless Sands | - | - | DRY, HOT, NETHER, PLAINS, SANDY, SAVANNA | - | NetherEx | Only exists in the Nether |
+| 84 | Fungi Forest | - | - | COLD, DRY, HOT, MUSHROOM, NETHER, PLAINS, SAVANNA, WET | - | NetherEx | Only exists in the Nether |
+| 85 | Torrid Wasteland | - | - | DRY, HOT, NETHER, PLAINS, SAVANNA, WASTELAND | - | NetherEx | Only exists in the Nether |
+| 86 | Arctic Abyss | - | - | COLD, DRY, NETHER, PLAINS, WET | - | NetherEx | Only exists in the Nether |
+| 87 | Patchy Islands | Yes | No | SWAMP, WATER, WET | - | Betweenlands | Only exists in the Betweenlands |
+| 88 | Swamplands | Yes | No | DENSE, FOREST, SWAMP, WATER, WET | - | Betweenlands | Only exists in the Betweenlands |
+| 89 | Deep Waters | Yes | No | SWAMP, WATER | - | Betweenlands | Only exists in the Betweenlands |
+| 90 | Coarse Islands | Yes | No | SWAMP, WATER, WET | - | Betweenlands | Only exists in the Betweenlands |
+| 91 | Raised Isles | Yes | No | SWAMP, WATER, WET | - | Betweenlands | Only exists in the Betweenlands |
+| 92 | Sludge Plains | Yes | No | DEAD, SWAMP, WASTELAND, WET | - | Betweenlands | Only exists in the Betweenlands |
+| 93 | Marsh 0 | Yes | No | SWAMP, WATER, WET | - | Betweenlands | Only exists in the Betweenlands |
+| 94 | Marsh 1 | Yes | No | SWAMP, WATER, WET | - | Betweenlands | Only exists in the Betweenlands |
+| 95 | Swamplands Clearing | Yes | No | DENSE, FOREST, SWAMP, WATER, WET | - | Betweenlands | Only exists in the Betweenlands |
+| 96 | Sludge Plains Clearing | Yes | No | DEAD, SWAMP, WASTELAND, WET | - | Betweenlands | Only exists in the Betweenlands |
 | 127 | The Void | - | - | VOID | - | Minecraft | Only exists below elevation 0 |
 | 129 | Sunflower Plains | Yes | No | PLAINS, RARE | - | Minecraft |  |
 | 130 | Desert M | No | No | DRY, HOT, RARE, SANDY | - | Minecraft |  |
