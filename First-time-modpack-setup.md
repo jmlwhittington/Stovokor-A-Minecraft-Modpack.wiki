@@ -32,7 +32,15 @@
 > 6. If everything goes alright during the last step, face a direction that you can run off into. Double tap and hold the _W_ key to start running, then double tap and hold the _Spacebar_ for a moment to start creative flight. Continue to fly into this direction for around a minute. Make sure you do not have any severe lag issues. You may experience some lag; this is okay, as you are flying at a **very high speed** and the world is generating around you on your computer rather than the server.
 > 7. Once you have flown for about a minute, turn back around 180 degrees and fly back the direction you came. You may want to land to do the running start for faster flight again. Ensure you have no lag issues. If you encounter very much lag here after the first few moments, it may signal a problem, as the world should have already generated as you flew through the first time but may have tapered off toward the end.
 > 8. After a moment, land and determine if you need or want to tweak _Render Distance_. _FOV_ (Field of View, if you feel the screen is not presented as wide enough), _Volume_, _Animations_, _Controls_, etc. from the _Options_ menu using the _Esc_ key. If you are experiencing issues and do not know what to do, contact the modpack author for assistance.
-> 9. You may continue to mess around in this test world, or you may hit the _Esc_ key and click _Exit_ to return to the main menu. Feel free to delete the test world in the _Singleplayer_ menu.
+> 9. Whenever you are done, hit the _Semicolon_/_;_ key.
+> 10. In the VoxelMap menu, click _Waypoints_ at the bottom left of the screen.
+> 11. Click _Options_ at the bottom of the screen. You may turn on _Deathpoints_ here if you wish (which creates a waypoint at the location of death whenever you die), or tweak the _Max Distance_ for waypoints if you find there to be too much clutter on the screen while playing.
+> 12. Click _Done_, and then click it again on the next screen.
+> 13. Click _Options_ near the bottom right of the screen.
+> 14. From here, you may tweak the _Location_ of the map on the screen (top right is recommended due to GUI elements from other mods), _Square Map_ (versus circular), _In-game Waypoints_ (_Signs_ is default), _Size_ (_Large_ is default), or _Minimap Rotation_ (presented as _options.minimap.rotation, and affects whether north is always aligned with the top or the map rotates with your orientation in-game).
+> 15. Click _Radar_. From here, you may tweak whether other players are presented on the map, how they're presented, and if mobs (hostile or passive) appear. It is not recommended you turn on hostile or passive mob radar, as it will not only increase CPU load on your computer, but also clutter the map intensely.
+> 16. It is not recommended you tweak other minimap options, as it may lag your computer or interfere with enjoyment of the modpack.
+> 17. From here, you may continue to mess around in this test world, or you may hit the _Esc_ key and click _Exit_ to return to the main menu. Feel free to delete the test world in the _Singleplayer_ menu.
 ## 3. Add the official multiplayer server to the multiplayer menu
 > 1. Click _Multiplayer_ on the main menu.
 > 2. Click _Add Server_.
