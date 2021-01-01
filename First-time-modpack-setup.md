@@ -40,7 +40,10 @@
 > 14. From here, you may tweak the _Location_ of the map on the screen (top right is recommended due to GUI elements from other mods), _Square Map_ (versus circular), _In-game Waypoints_ (_Signs_ is default), _Size_ (_Large_ is default), or _Minimap Rotation_ (presented as _options.minimap.rotation, and affects whether north is always aligned with the top or the map rotates with your orientation in-game). You may also _Hide Minimap_ from this menu, if you ever need to for some reason.
 > 15. Click _Radar_. From here, you may tweak whether other players are presented on the map, how they're presented, and if mobs (hostile or passive) appear. It is not recommended you turn on hostile or passive mob radar, as it will not only increase CPU load on your computer, but also clutter the map intensely.
 > 16. It is not recommended you tweak other minimap options, as it may lag your computer or interfere with enjoyment of the modpack. If you do decide to play around, you may contact the modpack author or check the Discord server for default minimap options.
-> 17. From here, you may continue to mess around in this test world, or you may hit the _Esc_ key and click _Exit_ to return to the main menu. Feel free to delete the test world in the _Singleplayer_ menu.
+> 17. Press the _F8_ key now when back in-game.
+> 18. It should auto-detect, but if it doesn't, change _nVidia GPU_ to _false_ if you do not have an nVidia GPU (AMD would be the most obvious other GPU brand).
+> 19. Do not tweak anything else here. Doing so may increase lag on your computer by a major amount.
+> 20. From here, you may continue to mess around in this test world, or you may hit the _Esc_ key and click _Exit_ to return to the main menu. Feel free to delete the test world in the _Singleplayer_ menu.
 ## 3. Add the official multiplayer server to the multiplayer menu
 > 1. Click _Multiplayer_ on the main menu.
 > 2. Click _Add Server_.
