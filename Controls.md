@@ -37,7 +37,7 @@
 | Sort Container | Sort the container's inventory | None |
 | Sort Player | Sort your inventory | None |
 
-Note that Deposit, Dropoff, and Merge are affected by the item favoriting feature from Quark. You may set these up to your leisure, but they are not set up by default in the modpack.
+Note that Deposit, Dropoff, and Merge are affected by the item favoriting feature from Quark. You may set these up to your leisure, but they are not configured by default in the modpack due to the buttons in the relevant GUIs being present.
 
 ### Quark Misc
 | Action | Description | Default Modpack Keybinding |
