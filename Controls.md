@@ -1,7 +1,17 @@
 ## Vanilla
 ### Movement
+| Action | Description | Default Modpack Keybinding |
+| --- | --- | --- |
+| Jump | Jump high enough to clear one block spaces by default (slightly depletes hunger) | Spacebar |
+| Sneak | Hold to crouch, prevents falling off the side of a block, sometimes combined with clicking (especially right-clicking) for various interactions with blocks/entities | Shift (Left) |
+| Sprint | Press to run faster (depletes hunger), does not need to be held down | Control (Left) |
+| Strafe Left | Move left | A |
+| Strafe Right | Move right | D |
+| Walk Backwards | Move backward | S |
+| Walk Forwards | Move forward | W |
 
 ### Gameplay
+
 
 ### Inventory
 
@@ -17,12 +27,12 @@
 ## Minimap Controls
 | Action | Description | Default Modpack Keybinding |
 | --- | --- | --- |
-| Toggle Fullscreen Map | Enlargens minimap to cover the entire screen | ; (Semicolon) |
+| Toggle Fullscreen Map | Enlargens minimap to cover the entire screen | Ctrl+. (Period) |
 | Toggle Mobs | **DO NOT USE** | None |
 | VoxelMap Menu | Opens VoxelMap menu, including entire world map | M |
 | Waypoint Hotkey | Opens waypoint placement GUI | , (Comma) |
-| Waypoint Menu | Opens waypoint menu | . (Period) |
-| Zoom | Zooms minimap in until reset at farthest zoom | N |
+| Waypoint Menu | Opens waypoint menu | Ctrl+, (Comma) |
+| Zoom | Zooms minimap in until reset at farthest zoom | . (Period) |
 | Toggle In-game Waypoints | **DO NOT USE** | None |
 
 ## Quark
