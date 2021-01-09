@@ -49,6 +49,7 @@
 | 46 | Aspen Grove | Yes | No | FOREST | - | Project: Vibrant Journeys |  |
 | 47 | Overgrown Spires | Yes | No | FOREST, JUNGLE | - | Project: Vibrant Journeys |  |
 | 48 | Blossoming Fields | Yes | No | FOREST | Yes | Project: Vibrant Journeys |  |
+| 49 | Baobab Fields | No | No | HOT, SAVANNA, SPARSE | Yes | Project: Vibrant Journeys | |
 | 49 | Highlands | Yes | No | PLAINS | - | Aether II | Only exists in the Aether |
 | 50 | Magnetic Hills | Yes | No | HILLS, HOT, SPARSE | - | Aether II | Only exists in the Aether |
 | 51 | Arctic Peaks | - | Yes | COLD, DENSE, MOUNTAIN, SNOWY | - | Aether II | Only exists in the Aether |
