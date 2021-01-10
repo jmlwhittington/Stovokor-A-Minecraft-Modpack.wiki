@@ -14,4 +14,4 @@
 | 7 | Twilight Forest | Twilight Forest |
 | 20 | Betweenlands | Betweenlands |
 
-* It is worth noting that every player will have a different space station ID.
+It is worth noting that every player will have a different space station ID.
