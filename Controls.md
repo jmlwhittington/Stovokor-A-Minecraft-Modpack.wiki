@@ -55,3 +55,12 @@ Note that Deposit, Dropoff, and Merge are affected by the item favoriting featur
 | Change Hotbar | Shows your entire inventory above your hotbar, then press 1, 2, or 3 to switch that respective inventory row with your hotbar | I (Letter i) |
 | Lock Orientation |  Locks a rotation, and optionally a block half, if you're looking at a block (any further blocks placed are changed to that direction, regardless of how you were facing when placing them) | C |
 | Toggle Autojump | Toggles autojump feature at top of controls | B |
+
+### Waila
+| Action | Description | Default Modpack Keybinding |
+| --- | --- | --- |
+| Config screen | Opens HWYLA config screen, **DO NOT MESS AROUND IN HERE** | Ctrl+Backspace |
+| Show liquids | Toggles showing liquids on HWYLA GUI, can be difficult to work with when underwater | Insert |
+| Show recipe | Unknown usage, **DO NOT USE** | None |
+| Show usage | Unknown usage, **DO NOT USE** | None |
+| Show/Hide | Shows/hides HWYLA GUI at top of screen when looking at blocks or entities | Backspace |
