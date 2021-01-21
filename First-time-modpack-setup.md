@@ -41,9 +41,10 @@
 > 15. Click _Radar_. From here, you may tweak whether other players are presented on the map, how they're presented, and if mobs (hostile or passive) appear. It is not recommended you turn on hostile or passive mob radar, as it will not only increase CPU load on your computer, but also clutter the map intensely.
 > 16. It is not recommended you tweak other minimap options, as it may lag your computer or interfere with enjoyment of the modpack. If you do decide to play around, you may contact the modpack author or check the Discord server for default minimap options.
 > 17. Press the _F8_ key now when back in-game.
-> 18. It should auto-detect, but if it doesn't, change _nVidia GPU_ to _false_ if you do not have an nVidia GPU (AMD would be the most obvious other GPU brand).
-> 19. Do not tweak anything else here. Doing so may increase lag on your computer by a major amount.
+> 18. It should auto-detect, but if it doesn't, change _nVidia GPU_ to _false_ if you do not have an nVidia GPU (AMD would be the most obvious other GPU brand, but Intel integrated graphics are also a thing...albeit not recommended for running a modpack like this). If you did have to tweak this option, scroll down to _Reeds_, click it, and click _Biome List_. If _Ocean_ is not _false_, you will have to reset your biome list. This is not a major problem and you can still play without doing so, but contact the modpack author for more assistance if this is the case.
+> 19. Do not tweak anything else here without first consulting the modpack author. Doing so may increase lag on your computer by a major amount.
 > 20. From here, you may continue to mess around in this test world, or you may hit the _Esc_ key and click _Exit_ to return to the main menu. Feel free to delete the test world in the _Singleplayer_ menu.
+> 21. If you would like to set up a custom skin, see the _Optional: Custom Skins_ section at the bottom of the page.
 ## 3. Add the official multiplayer server to the multiplayer menu
 > 1. Click _Multiplayer_ on the main menu.
 > 2. Click _Add Server_.
@@ -57,3 +58,9 @@
 > To install a shader, download the file from whatever official source you can find (be sure to stay safe on the Internet!), then go to the _Video Settings_ in the _Options_ menu. Click _Shaders_, then click _Shaders Folder_ at the bottom of the screen. Drag the shader _.rar_ file into the folder that appears, then close it. Make sure you are in the main menu, as this process may freeze Minecraft otherwise. Click the shader you installed inside of the menu from here, and wait a moment. If it takes any longer than a few minutes, you may wish to forcibly close out of Minecraft. If this happens again, your computer may not be able to support the shader you have chosen. From here, you can tweak _Shader Options_ and other options here in the main _Shaders_ menu, if you know what you are doing.
 
 > If the shader produces lag, the modpack author will unfortunately not be able to help out, as Minecraft and Java are finicky beasts. Your computer may be higher end, but shaders may still fight you, so use at your own risk!
+## Optional: Custom Skins
+> If you would like to use a custom skin not hosted by the official Mojang servers, you can go to [Ely.by](https://ely.by/) and create an account there. Unfortunately, the name of the account has to match the name you are using in-game. If you are unable to create an account under the name you are using, please contact the modpack author for more options.
+
+> Once you have made an account, you can go to their [skins database](https://ely.by/skins) and browse to your heart's content. Once you find one you like, you only need to click the checkmark at the top left of the image to select it. If you decide you want to use a skin from another source, you can browse anywhere on the Internet and go to [add skin](https://ely.by/skins/add) to upload it there and click the checkmark to the left of the image to select it.
+
+> After choosing a skin, make sure to test it out in-game. It should work properly, but if you have any issues, please contact the modpack author.
