@@ -46,4 +46,4 @@ This is just a list of changes of note to various mods within the modpack, for y
 
 10. The battlesign, frying pan, hammer, kama, and scythe from Tinkers' Construct do not work with Dynamic Sword Skills. I tried to get them to work, and they failed for some reason. I believe it is because they have more utility purposes in the game, so officially they are not full combat weapons from my perspective.
 
-11. You cannot use mounts in any dimension other than the overworld, the Nether, the End, or the Aether. Mounts may be subject to death too easily or otherwise break the mod's progression. You will be notified upon entering a dimension whether or not you are currently able to use mounts within it as a reminder.
+11. You cannot use mounts in any dimension other than the overworld, the Nether, the End, the Aether, or any Galacticraft destination (Moon, Mars, Asteroids, Venus, Space Stations). Mounts may otherwise break the mod's progression. You will be notified upon entering a dimension whether or not you are currently able to use mounts within it as a reminder.
