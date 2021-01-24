@@ -1,4 +1,4 @@
-This is just a list of changes of note to various mods within the modpack, for your notice:
+This is just a list of changes of note to various mods within the modpack, for your notice. It is by no means comprehensive, but does tackle major changes.
 
 1. Juniper, redwood, and mangrove trees from Project: Vibrant Journeys do not work properly with Chop Down Updated, so they have been removed from working with it. As well, mutant trees from the Aether do not always work properly, but are still included due to them working most of the time. Other trees may decide to not cooperate perfectly, so just be aware. For anything that does not work by default or which you want to be sure of working, check out the lumberaxes from Tinkers' Construct, which cut down the entire tree at once rather than felling it.
 
@@ -49,3 +49,5 @@ This is just a list of changes of note to various mods within the modpack, for y
 10. The battlesign, frying pan, hammer, kama, and scythe from Tinkers' Construct do not work with Dynamic Sword Skills. I tried to get them to work, and they failed for some reason. I believe it is because they have more utility purposes in the game, so officially they are not full combat weapons from my perspective.
 
 11. You cannot use mounts in any dimension other than the overworld, the Nether, the End, the Aether, or any Galacticraft destination (Moon, Mars, Asteroids, Venus, Space Stations). Mounts may otherwise break the mod's progression. You will be notified upon entering a dimension whether or not you are currently able to use mounts within it as a reminder.
+
+12. Slime islands from Tinkers' Construct do not spawn naturally. They will be handled through another manner in the starting area.
