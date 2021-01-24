@@ -70,6 +70,8 @@
 > Spice of Life: Carrot Edition
 > You will now see a gold outline around shanks on the hunger bar, showing your saturation, which is a measure of how full you are before your hunger starts going down. Behind the hunger bar, you will see a crosshatch gray pattern that fills up over time. This is exhaustion, which is how long before saturation or hunger decreases through certain activities. You can also see how much food will restore hunger by hovering over it.
 > One of the starting items is a book tied to this mod that will show you how many foods you have eaten. It is worth noting, you can raise your health by eating enough new foods that restore enough hunger, up to 10 more hearts for a total of 20! Be warned though: this will reset every time you die.
+> ### Dynamic Sword Skills
+> One of the items you start with is a skill orb of basic technique. Once used, this allows you to lock on to mobs by pressing the _X_ key, and switch targets by pressing the _Z_ key. Other skills will be unlocked over time, through quests at the starting area.
 > ### Quark
 > You will notice a box appear to the left of the toolbar to show how much you have of the item you are currently holding is in your inventory in total. You will also see them appear for arrows, and armor durability when it is damaged to the right of the toolbar. Hovering over a weapon will show its attack damage and speed.
 > ### Any mod with new dimensions (Twilight Forest and the Betweenlands are huge on this, maybe not as much Galacticraft, Fossils and Archeology Revival, and the Aether)
