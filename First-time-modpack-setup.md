@@ -30,8 +30,10 @@
 > 4. Enter the _Server Address_ from the Discord server or other official source.
 > 5. Click _Done_.
 > 6. Join when ready.
-> 7. Make sure to grab the starting items at the inn nearby.
-> 8. Be warned you cannot build within the bounds of the starting area. You will have to go farther out. Press _E_ and click the map icon at the top left of the screen to see if you are within a claimed chunk, such as the starting area.
+> 7. Once logged in, you will need to authenticate your username. Type in "/auth register [password]" with [password] replaced with a password of your choosing. Then, type "/auth login [password]" to log in. You will need to do this every time you log in, but it protects your account an extra level.
+> 8. Make sure to grab the starting items at the inn nearby.
+> 9. Be warned you cannot build within the bounds of the starting area. You will have to go farther out. Press _E_ and click the map icon at the top left of the screen to see if you are within a claimed chunk, such as the starting area. See _FTB Utilities_ below for more info.
+> 10. Report all issues in the official Discord server or to the modpack author. You can also ask questions this way, as well as find the wikis for each mod in the server to learn more on your own.
 ## 3. A few important mod setups
 > ### VoxelMap
 > 1. To access the map menu, hit the _M_ key.
@@ -46,6 +48,7 @@
 > 1. Press the _F8_ key.
 > 2. It should auto-detect, but if it doesn't, change _nVidia GPU_ to _false_ if you do not have an nVidia GPU (AMD would be the most obvious other GPU brand, but Intel integrated graphics are also a thing...albeit not recommended for running a modpack like this). If you did have to tweak this option, scroll down to _Reeds_, click it, and click _Biome List_. If _Ocean_ is not _false_, you will have to reset your biome list. This is not a major problem and you can still play without doing so, but contact the modpack author for more assistance if this is the case.
 > 3. Do not tweak anything else here without first consulting the modpack author. Doing so may increase lag on your computer by a major amount.
+> 4. You may sometimes see errors in chat saying something did not render properly. Do not report these unless they are constant.
 > ### CustomSkinLoader
 > If you would like to use a custom skin not hosted by the official Mojang servers, you can go to [Ely.by](https://ely.by/) and create an account there. Unfortunately, the name of the account has to match the name you are using in-game. If you are unable to create an account under the name you are using, please contact the modpack author for more options.
 
@@ -59,6 +62,29 @@
 > 3. Once you have done this, exit out of this menu and press _E_ again.
 > 4. Click the map icon at the top left of the screen. Here, you can claim chunks once you have made your team. Click on any chunk visible to protect it from sky to bedrock, and right click it to unclaim it. You can do this for up to 100 chunks by default, but if you wish to request more, contact the modpack author.
 > 5. You can also use this mod to keep chunks loaded while you are online (it stops working when you log out, but reactivates every time you come back on until you tell it not to). This allows certain processes to run, such as crops growing or machines running, even while you are away from them. To do this, stand in the chunk you wish to keep loaded, and type "/chunks load" into chat to load the chunk you are standing in, if you have it claimed. To unload it, type "chunks unload" into chat to unload the chunk you are standing in. You can see which chunks are loaded through the same menu you use to claim and unclaim them by hovering over them to see if they are loaded or not. Be warned, your chunks are subject to being unloaded by the admin team if you are abusing this.
+> 6. While other players should not be able to hurt your animals in your chunks, they may still be able to capture them with animal nets, and other monsters can still harm them. You want to take care to prevent access to your animals, but this is still no excuse for others to abuse this. I will ban people for abusing this.
+> GraveStone Mod
+> When you die, you will drop a gravestone. This will hold all of your items, except for those in backpacks from the Wearable Backpacks mod, which will spill out on the ground around you (the price to pay for an extra inventory). Only you can break the gravestone, and it never disappears. If you die in lava or something else dangerous, you will however want to remove anything that destroys the blocks around the gravestone, or they may be destroyed upon breaking it.
+> HWYLA/WAILA
+> You will notice a box at the top of the screen when you are looking at blocks and entities, telling you what they are and other information about them if available. To turn this on of off, press _Backspace_. To allow it to display liquids or turn this off, press _Insert_.
+> Spice of Life: Carrot Edition
+> You will now see a gold outline around shanks on the hunger bar, showing your saturation, which is a measure of how full you are before your hunger starts going down. Behind the hunger bar, you will see a crosshatch gray pattern that fills up over time. This is exhaustion, which is how long before saturation or hunger decreases through certain activities. You can also see how much food will restore hunger by hovering over it.
+> One of the starting items is a book tied to this mod that will show you how many foods you have eaten. It is worth noting, you can raise your health by eating enough new foods that restore enough hunger, up to 10 more hearts for a total of 20! Be warned though: this will reset every time you die.
+> ### Quark
+> You will notice a box appear to the left of the toolbar to show how much you have of the item you are currently holding is in your inventory in total. You will also see them appear for arrows, and armor durability when it is damaged to the right of the toolbar. Hovering over a weapon will show its attack damage and speed.
+> ### Any mod with new dimensions (Twilight Forest and the Betweenlands are huge on this, maybe not as much Galacticraft, Fossils and Archeology Revival, and the Aether)
+> You are probably going to want to manually turn down your own _View Distance_ if you are experiencing framerate drops in these dimensions, at least while in them. Twilight Forest has a weird bug where your framerate will drop in heavily forested areas even if it has been fine for a while. You can press F3 + A to reload all chunks you are currently seeing to fix it.
+> ### Galacticraft
+> Once you have flown in a rocket to another planet, you will be in third person. Press F5 twice to fix this and go back into first person.
+> ### Aether
+> If you die going into the Aether, you should still spawn near the start of it. I have no clue how to correct this, but it is rare. 
+> If a message pops up about a buggy intro and it spawns you in a weird tower area, just climb the tower and go through the portal. This feature is disabled, but it still gets through sometimes the first time going in.
+> ### Minecolonies
+> You must be 1000 blocks away from spawn to build a colony, and 600 blocks away from other colonies. This should not be a major issue.
+> ### Any pet/mount/farm animal/etc.
+> Please, name tag your animals to make sure they never disappear. I am not responsible for this. You can make name tags with string and leather, and you can make string with hemp fiber which can be grown. You will need an anvil to put a name on a name tag, but these are all easily obtainable items.
+> Zoo & Wild Animals Rebuilt
+> You may see an update box at the top right of the screen for this mod. Ignore it. They chose to remove capability for add-ons to it with newer versions, and they do not have any new features worth it in the new versions to offset the add-ons.
 
 ## Optional: Shaders
 > If you would like to mess around with shaders, this is totally okay! This will not interfere with anything other than maybe default shaders in the Twilight Forest and Betweenlands mods. If you experience issues with those or any other mods, contact the modpack author for assistance. There are multiple ways around some of these issues.
