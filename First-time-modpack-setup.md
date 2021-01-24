@@ -23,16 +23,16 @@
 > **DO NOT**, and I repeat, **DO NOT** touch anything _Config_ wise in the _Mods_ menu. Changes here will **ABSOLUTELY** break the modpack's compatibility with the official multiplayer server. You may not notice anything immediately, but there will be consequences on your end, up to and including crashes to desktop.
 > ### Restart the game
 > If you edited anything, it is advised you restart your game at this point. Click _Quit Game_ on the main menu, and relaunch the game from the launcher.
-## 2. Test out a singleplayer creative game prior to joining the server
-> 1. Click _Singleplayer_ on the main menu.
-> 2. Click _Create New World_.
-> 3. The _World Name_ is irrelevant, but the _Game Mode_ **must be on creative**.
-> 4. Click _Create New World_ to start the process. Be patient, it may take a few seconds.
-> 5. As soon as the world loads, walk around a bit and test things out to see if you have any lag issues. You may be prompted with some default messages, updates available, etc.; just wait a moment for them to disappear. If you see the default message available for VoxelMap, press the _Z_ key twice.
-> 6. If everything goes alright during the last step, face a direction that you can run off into. Double tap and hold the _W_ key to start running, then double tap and hold the _Spacebar_ for a moment to start creative flight. Continue to fly into this direction for around a minute. Make sure you do not have any severe lag issues. You may experience some lag; this is okay, as you are flying at a **very high speed** and the world is generating around you on your computer rather than the server.
-> 7. Once you have flown for about a minute, turn back around 180 degrees and fly back the direction you came. You may want to land to do the running start for faster flight again. Ensure you have no lag issues. If you encounter very much lag here after the first few moments, it may signal a problem, as the world should have already generated as you flew through the first time but may have tapered off toward the end.
-> 8. After a moment, land and determine if you need or want to tweak _Render Distance_. _FOV_ (Field of View, if you feel the screen is not presented as wide enough), _Volume_, _Animations_, _Controls_, etc. from the _Options_ menu using the _Esc_ key. If you are experiencing issues and do not know what to do, contact the modpack author for assistance.
-> 9. Whenever you are done, hit the _M_ key.
+## 2. Add the official multiplayer server to the multiplayer menu
+> 1. Click _Multiplayer_ on the main menu.
+> 2. Click _Add Server_.
+> 3. Change the _Server Name_ to _Stovokor_.
+> 4. Enter the _Server Address_ from the Discord server or other official source.
+> 5. Click _Done_.
+> 6. Join when ready.
+> 7. Make sure to grab the starting items at the inn nearby.
+> 8. Be warned you cannot build within the bounds of the starting area. You will have to go farther out. Press _E_ and click the map icon at the top left of the screen to see if you are within a claimed chunk, such as the starting area.
+> 9. Whenever you are done getting ready, hit the _M_ key.
 > 10. In the VoxelMap menu, click _Waypoints_ at the bottom left of the screen.
 > 11. Click _Options_ at the bottom of the screen. You may turn on _Deathpoints_ here if you wish (which creates a waypoint at the location of death whenever you die), or tweak the _Max Distance_ for waypoints if you find there to be too much clutter on the screen while playing.
 > 12. Click _Done_, and then click it again on the next screen.
@@ -45,13 +45,6 @@
 > 19. Do not tweak anything else here without first consulting the modpack author. Doing so may increase lag on your computer by a major amount.
 > 20. From here, you may continue to mess around in this test world, or you may hit the _Esc_ key and click _Exit_ to return to the main menu. Feel free to delete the test world in the _Singleplayer_ menu.
 > 21. If you would like to set up a custom skin, see the _Optional: Custom Skins_ section at the bottom of the page.
-## 3. Add the official multiplayer server to the multiplayer menu
-> 1. Click _Multiplayer_ on the main menu.
-> 2. Click _Add Server_.
-> 3. Change the _Server Name_ to _Stovokor_.
-> 4. Enter the _Server Address_ from the Discord server or other official source.
-> 5. Click _Done_.
-> 6. Join when ready.
 ## Optional: Shaders
 > If you would like to mess around with shaders, this is totally okay! This will not interfere with anything other than maybe default shaders in the Twilight Forest and Betweenlands mods. If you experience issues with those or any other mods, contact the modpack author for assistance. There are multiple ways around some of these issues.
 
