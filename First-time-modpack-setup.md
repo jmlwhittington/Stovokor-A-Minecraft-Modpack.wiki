@@ -74,6 +74,7 @@
 > One of the items you start with is a skill orb of basic technique. Once used, this allows you to lock on to mobs by pressing the _X_ key, and switch targets by pressing the _Z_ key. Other skills will be unlocked over time, through quests at the starting area.
 > ### Quark
 > You will notice a box appear to the left of the toolbar to show how much you have of the item you are currently holding is in your inventory in total. You will also see them appear for arrows, and armor durability when it is damaged to the right of the toolbar. Hovering over a weapon will show its attack damage and speed.
+> There are also new inventory icons, such as depositing to chests, sorting, extracting from chests, etc. One of these is a trash can for deleting items, which appears to the bottom right of your inventory. It appears slightly off to the right inside of the JEI interface, so just keep this in mind.
 > ### Any mod with new dimensions (Twilight Forest and the Betweenlands are huge on this, maybe not as much Galacticraft, Fossils and Archeology Revival, and the Aether)
 > You are probably going to want to manually turn down your own _View Distance_ if you are experiencing framerate drops in these dimensions, at least while in them. Twilight Forest has a weird bug where your framerate will drop in heavily forested areas even if it has been fine for a while. You can press F3 + A to reload all chunks you are currently seeing to fix it.
 > ### Galacticraft
