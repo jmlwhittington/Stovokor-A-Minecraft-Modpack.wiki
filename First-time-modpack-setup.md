@@ -32,28 +32,37 @@
 > 6. Join when ready.
 > 7. Make sure to grab the starting items at the inn nearby.
 > 8. Be warned you cannot build within the bounds of the starting area. You will have to go farther out. Press _E_ and click the map icon at the top left of the screen to see if you are within a claimed chunk, such as the starting area.
-> 9. Whenever you are done getting ready, hit the _M_ key.
-> 10. In the VoxelMap menu, click _Waypoints_ at the bottom left of the screen.
-> 11. Click _Options_ at the bottom of the screen. You may turn on _Deathpoints_ here if you wish (which creates a waypoint at the location of death whenever you die), or tweak the _Max Distance_ for waypoints if you find there to be too much clutter on the screen while playing.
-> 12. Click _Done_, and then click it again on the next screen.
-> 13. Click _Options_ near the bottom right of the screen.
-> 14. From here, you may tweak the _Location_ of the map on the screen (top right is recommended due to GUI elements from other mods), _Square Map_ (versus circular), _In-game Waypoints_ (_Signs_ is default), _Size_ (_Large_ is default), or _Minimap Rotation_ (presented as _options.minimap.rotation, and affects whether north is always aligned with the top or the map rotates with your orientation in-game). You may also _Hide Minimap_ from this menu, if you ever need to for some reason.
-> 15. Click _Radar_. From here, you may tweak whether other players are presented on the map, how they're presented, and if mobs (hostile or passive) appear. It is not recommended you turn on hostile or passive mob radar, as it will not only increase CPU load on your computer, but also clutter the map intensely.
-> 16. It is not recommended you tweak other minimap options, as it may lag your computer or interfere with enjoyment of the modpack. If you do decide to play around, you may contact the modpack author or check the Discord server for default minimap options.
-> 17. Press the _F8_ key now when back in-game.
-> 18. It should auto-detect, but if it doesn't, change _nVidia GPU_ to _false_ if you do not have an nVidia GPU (AMD would be the most obvious other GPU brand, but Intel integrated graphics are also a thing...albeit not recommended for running a modpack like this). If you did have to tweak this option, scroll down to _Reeds_, click it, and click _Biome List_. If _Ocean_ is not _false_, you will have to reset your biome list. This is not a major problem and you can still play without doing so, but contact the modpack author for more assistance if this is the case.
-> 19. Do not tweak anything else here without first consulting the modpack author. Doing so may increase lag on your computer by a major amount.
-> 20. From here, you may continue to mess around in this test world, or you may hit the _Esc_ key and click _Exit_ to return to the main menu. Feel free to delete the test world in the _Singleplayer_ menu.
-> 21. If you would like to set up a custom skin, see the _Optional: Custom Skins_ section at the bottom of the page.
+## 3. A few important mod setups
+> ### VoxelMap
+> 1. To access the map menu, hit the _M_ key.
+> 2. In the VoxelMap menu, click _Waypoints_ at the bottom left of the screen.
+> 3. Click _Options_ at the bottom of the screen. You may turn on _Deathpoints_ here if you wish (which creates a waypoint at the location of death whenever you die), or tweak the _Max Distance_ for waypoints if you find there to be too much clutter on the screen while playing.
+> 4. Click _Done_, and then click it again on the next screen.
+> 5. Click _Options_ near the bottom right of the screen.
+> 6. From here, you may tweak the _Location_ of the map on the screen (top right is recommended due to GUI elements from other mods), _Square Map_ (versus circular), _In-game Waypoints_ (_Signs_ is default), _Size_ (_Large_ is default), or _Minimap Rotation_ (presented as _options.minimap.rotation, and affects whether north is always aligned with the top or the map rotates with your orientation in-game). You may also _Hide Minimap_ from this menu, if you ever need to for some reason.
+> 7. Click _Radar_. From here, you may tweak whether other players are presented on the map, how they're presented, and if mobs (hostile or passive) appear. It is not recommended you turn on hostile or passive mob radar, as it will not only increase CPU load on your computer, but also clutter the map intensely.
+> 8. It is not recommended you tweak other minimap options, as it may lag your computer or interfere with enjoyment of the modpack. If you do decide to play around, you may contact the modpack author or check the Discord server for default minimap options.
+> ### Better Foliage
+> 1. Press the _F8_ key.
+> 2. It should auto-detect, but if it doesn't, change _nVidia GPU_ to _false_ if you do not have an nVidia GPU (AMD would be the most obvious other GPU brand, but Intel integrated graphics are also a thing...albeit not recommended for running a modpack like this). If you did have to tweak this option, scroll down to _Reeds_, click it, and click _Biome List_. If _Ocean_ is not _false_, you will have to reset your biome list. This is not a major problem and you can still play without doing so, but contact the modpack author for more assistance if this is the case.
+> 3. Do not tweak anything else here without first consulting the modpack author. Doing so may increase lag on your computer by a major amount.
+> ### CustomSkinLoader
+> If you would like to use a custom skin not hosted by the official Mojang servers, you can go to [Ely.by](https://ely.by/) and create an account there. Unfortunately, the name of the account has to match the name you are using in-game. If you are unable to create an account under the name you are using, please contact the modpack author for more options.
+
+> Once you have made an account, you can go to their [skins database](https://ely.by/skins) and browse to your heart's content. Once you find one you like, you only need to click the checkmark at the top left of the image to select it. If you decide you want to use a skin from another source, you can browse anywhere on the Internet and go to [add skin](https://ely.by/skins/add) to upload it there and click the checkmark to the left of the image to select it.
+
+> After choosing a skin, make sure to test it out in-game. It should work properly, but if you have any issues, please contact the modpack author.
+> ### FTB Utilities
+> The two most important features of this mod for you: teams and chunk claiming.
+> 1. Press _E_, then click the red/blue/green person icons at the top left of the screen.
+> 2. Here, you can make your own team, which is necessary for claiming chunks and allowing others to access your claimed chunks.
+> 3. Once you have done this, exit out of this menu and press _E_ again.
+> 4. Click the map icon at the top left of the screen. Here, you can claim chunks once you have made your team. Click on any chunk visible to protect it from sky to bedrock, and right click it to unclaim it. You can do this for up to 100 chunks by default, but if you wish to request more, contact the modpack author.
+> 5. You can also use this mod to keep chunks loaded while you are online (it stops working when you log out, but reactivates every time you come back on until you tell it not to). This allows certain processes to run, such as crops growing or machines running, even while you are away from them. To do this, stand in the chunk you wish to keep loaded, and type "/chunks load" into chat to load the chunk you are standing in, if you have it claimed. To unload it, type "chunks unload" into chat to unload the chunk you are standing in. You can see which chunks are loaded through the same menu you use to claim and unclaim them by hovering over them to see if they are loaded or not. Be warned, your chunks are subject to being unloaded by the admin team if you are abusing this.
+
 ## Optional: Shaders
 > If you would like to mess around with shaders, this is totally okay! This will not interfere with anything other than maybe default shaders in the Twilight Forest and Betweenlands mods. If you experience issues with those or any other mods, contact the modpack author for assistance. There are multiple ways around some of these issues.
 
 > To install a shader, download the file from whatever official source you can find (be sure to stay safe on the Internet!), then go to the _Video Settings_ in the _Options_ menu. Click _Shaders_, then click _Shaders Folder_ at the bottom of the screen. Drag the shader _.rar_ file into the folder that appears, then close it. Make sure you are in the main menu, as this process may freeze Minecraft otherwise. Click the shader you installed inside of the menu from here, and wait a moment. If it takes any longer than a few minutes, you may wish to forcibly close out of Minecraft. If this happens again, your computer may not be able to support the shader you have chosen. From here, you can tweak _Shader Options_ and other options here in the main _Shaders_ menu, if you know what you are doing.
 
 > If the shader produces lag, the modpack author will unfortunately not be able to help out, as Minecraft and Java are finicky beasts. Your computer may be higher end, but shaders may still fight you, so use at your own risk!
-## Optional: Custom Skins
-> If you would like to use a custom skin not hosted by the official Mojang servers, you can go to [Ely.by](https://ely.by/) and create an account there. Unfortunately, the name of the account has to match the name you are using in-game. If you are unable to create an account under the name you are using, please contact the modpack author for more options.
-
-> Once you have made an account, you can go to their [skins database](https://ely.by/skins) and browse to your heart's content. Once you find one you like, you only need to click the checkmark at the top left of the image to select it. If you decide you want to use a skin from another source, you can browse anywhere on the Internet and go to [add skin](https://ely.by/skins/add) to upload it there and click the checkmark to the left of the image to select it.
-
-> After choosing a skin, make sure to test it out in-game. It should work properly, but if you have any issues, please contact the modpack author.
