@@ -19,6 +19,8 @@ This is just a list of changes of note to various mods within the modpack, for y
 >> * HarvestCraft: fresh milk from Better Animals Plus' goat's milk
 >> * Waystones: waystone
 >> * Quark: colored runes (for colors unobtainable through naturally generated crystal caves)
+>> * Project Vibrant Journeys: Limestone, marble, and basalt from raw limestone, marble, and basalt from Chisel
+>> * Chisel: Raw limestone, marble, and basalt from limestone, marble, and basalt from Project Vibrant Journeys
 
 3. The following mobs are unobtainable/unobservable, no matter what you do, and their drops have either been removed, given to other mobs, or the recipes they were used for replaced with something else from another mod:
 > * **Exotic Birds**
