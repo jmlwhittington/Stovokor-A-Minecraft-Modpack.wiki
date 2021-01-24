@@ -1,3 +1,5 @@
+Currently under construction. To see all controls, check out the _Options_ menu, or ask the modpack author.
+
 ## Vanilla
 ### Movement
 | Action | Description | Default Modpack Keybinding |
@@ -11,7 +13,6 @@
 | Walk Forwards | Move forward | W |
 
 ### Gameplay
-
 
 ### Inventory
 
